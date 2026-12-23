@@ -1,0 +1,6 @@
+{
+  "name": "RailReserve",
+  "description": "Smart railway reservation and operations platform with train search, fare comparison, live seat selection, atomic bookings, PDF e-tickets, customer dashboard, and admin analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
